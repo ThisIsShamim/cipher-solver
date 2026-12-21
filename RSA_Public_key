@@ -8,3 +8,9 @@ title : generate public key into private key
 # pip install -r requirements.txt
 # python3 RsaCtfTool.py --publickey id_rsa.pub --attack fermat --private > id_rsa
 
+
+cd RsaCtfTool
+pip3 install -e .
+
+RsaCtfTool --publickey id_rsa.pub --private
+
